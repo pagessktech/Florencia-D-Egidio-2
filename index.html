@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#F6F2EA">
+  <title>Florencia D'Egidio — Nutricionista | Nutrición integral & lactancia</title>
+  <meta name="description" content="Florencia D'Egidio — Nutricionista (UBA M.N. 10575). Planes nutricionales integrales, acompañamiento en lactancia y recetas reales. Turnos vía WhatsApp.">
+  <link rel="canonical" href="https://example.com/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Florencia D'Egidio — Nutricionista | Nutrición integral & lactancia">
+  <meta property="og:description" content="Planes nutricionales integrales, acompañamiento en lactancia y recetas reales en Buenos Aires. Reservá tu turno por WhatsApp.">
+  <meta property="og:image" content="https://placehold.co/1200x630/7DA36B/FFFFFF?text=Florencia+D'Egidio">
+  <meta property="og:locale" content="es_AR">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Florencia D'Egidio — Nutricionista">
+  <meta name="twitter:description" content="Nutrición integral y lactancia. Planes personalizados que respetan tu ritmo.">
+  <meta name="twitter:image" content="https://placehold.co/1200x630/7DA36B/FFFFFF?text=Florencia+D'Egidio">
+  <!-- Fonts: Poppins (titles) + Inter (body) with font-display:swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-cream:#F6F2EA;
+      --accent-peach:#E8B07A;
+      --accent-olive:#7DA36B;
+      --accent-deep:#385335;
+      --text-charcoal:#2E2E2E;
+      --white:#FFFFFF;
+      --gold:#E9C47A;
+      --glass: rgba(255,255,255,0.6);
+      --ease: cubic-bezier(.2,.9,.3,1);
+      --radius:14px;
+      --shadow: 0 10px 30px rgba(56,83,53,.15);
+      --shadow-soft: 0 6px 18px rgba(56,83,53,.12);
+      --max-w:1200px;
+    }
+
+    /* Resets & base */
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion: reduce){
+      html{scroll-behavior:auto}
+      *{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;scroll-behavior:auto !important}
+    }
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text-charcoal);
+      background:var(--bg-cream);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+    .container{max-width:var(--max-w);margin-inline:auto;padding:clamp(16px,2vw,24px)}
+    .visually-hidden{position:absolute!important;clip:rect(1px,1px,1px,1px)!important;width:1px;height:1px;overflow:hidden;white-space:nowrap}
+    :focus-visible{outline:3px solid var(--accent-olive);outline-offset:2px;border-radius:8px}
+
+    /* Preloader */
+    #preloader{
+      position:fixed;inset:0;background:var(--bg-cream);z-index:9999;
+      display:grid;place-items:center;
+      transition:opacity .6s ease, visibility .6s ease;
+    }
+    #preloader .wrap{text-align:center}
+    #preloader h1{
+      margin:0 0 14px;
+      font-family:Poppins, Inter, sans-serif;
+      font-weight:700;letter-spacing:.2px;
+      color:var(--accent-deep);
+      font-size:clamp(20px,2.5vw,28px);
+    }
+    #preloader .bar{
+      width:min(80vw,460px);height:10px;border-radius:999px;
+      background:rgba(56,83,53,.1);overflow:hidden;margin:10px auto 6px
+    }
+    #preloader .bar > span{
+      display:block;height:100%;width:0%;
+      background:linear-gradient(90deg,var(--gold),var(--accent-peach));
+      border-radius:inherit;transition:width .4s var(--ease);
+    }
+    #preloader .percent{font-variant-numeric:tabular-nums;color:#5a5a5a;font-size:14px}
+    #preloader.done{opacity:0;visibility:hidden}
+
+    /* Header / Nav */
+    header{
+      position:sticky;top:0;z-index:60;backdrop-filter:saturate(1.2) blur(6px);
+      background:color-mix(in srgb, var(--bg-cream) 78%, transparent);
+      border-bottom:1px solid rgba(56,83,53,.08);
+      transition:background .35s var(--ease), box-shadow .35s var(--ease), transform .25s var(--ease);
+    }
+    header.scrolled{box-shadow:0 6px 24px rgba(56,83,53,.08);background:rgba(246,242,234,.9)}
+    nav[aria-label]{display:flex;align-items:center;gap:14px;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand svg{width:40px;height:40px}
+    .brand .name{font-weight:700;font-family:Poppins, Inter, sans-serif;color:var(--accent-deep);letter-spacing:.2px}
+    .nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .nav-links a{padding:10px 8px;border-radius:8px}
+    .nav-links a:hover{background:rgba(56,83,53,.06)}
+    .btn{
+      --bg: var(--accent-olive); --fg: var(--white);
+      display:inline-flex;align-items:center;gap:10px;
+      padding:12px 18px;border-radius:999px;border:0;background:var(--bg);color:var(--fg);
+      font-weight:600;box-shadow:0 8px 20px rgba(125,163,107,.25);
+      transform:translateZ(0);transition:transform .35s var(--ease), box-shadow .35s var(--ease), opacity .3s ease;
+      cursor:pointer;text-decoration:none;
+    }
+    .btn:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 14px 28px rgba(125,163,107,.3)}
+    .btn:active{transform:translateY(-1px)}
+    .btn-ghost{--bg:transparent;--fg:var(--accent-deep);border:1px solid rgba(56,83,53,.2);box-shadow:none}
+    .btn-ghost:hover{box-shadow:var(--shadow-soft);background:rgba(255,255,255,.6)}
+    .btn-glow{
+      --bg: linear-gradient(135deg,var(--gold),var(--accent-peach));
+      box-shadow:0 8px 26px rgba(233,196,122,.35);
+      position:relative;
+    }
+    .btn-glow::after{
+      content:"";position:absolute;inset:-8px;border-radius:inherit;
+      box-shadow:0 0 0 0 rgba(233,196,122,.5);opacity:.7;transition:box-shadow .8s ease;
+    }
+    .btn-glow:hover::after{box-shadow:0 0 0 12px rgba(233,196,122,0)}
+    .cta-inline{display:flex;gap:10px;flex-wrap:wrap}
+
+    /* Hero */
+    .hero{
+      position:relative;isolation:isolate;
+      background:linear-gradient(135deg,var(--bg-cream), var(--accent-peach) 60%);
+      overflow:hidden;
+    }
+    .hero .container{display:grid;gap:28px;align-items:center}
+    .hero h1{
+      font-family:Poppins, Inter, sans-serif;font-size:clamp(28px,5.6vw,56px);
+      line-height:1.08;margin:0 0 10px;color:var(--accent-deep);
+      text-wrap:balance;
+    }
+    .hero h1 .underline{
+      background:linear-gradient(120deg,transparent 60%, var(--gold) 60% 100%);
+      box-decoration-break:clone;padding-right:8px
+    }
+    .hero p.subtitle{font-size:clamp(16px,2.4vw,20px);margin:6px 0 18px;color:#444;max-width:50ch}
+    .hero-media{
+      position:relative;max-width:520px;margin-inline:auto;
+      perspective:800px;
+    }
+    .profile-card{
+      background:var(--white);border-radius:20px;padding:14px;border:1px solid rgba(56,83,53,.08);
+      box-shadow:var(--shadow);transform-style:preserve-3d;transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+    }
+    .profile-card:hover{box-shadow:0 18px 44px rgba(56,83,53,.18);transform:translateY(-4px)}
+    .profile-card img{border-radius:14px;width:100%;height:auto;object-fit:cover}
+    .microcard{
+      position:absolute;right:6px;bottom:-10px;background:var(--glass);backdrop-filter: blur(10px);
+      border:1px solid rgba(56,83,53,.12);border-radius:14px;padding:10px 12px;box-shadow:var(--shadow-soft)
+    }
+    .microcard strong{color:var(--accent-deep)}
+    .hero .decor{
+      position:absolute;inset:0;pointer-events:none;opacity:.12
+    }
+
+    /* Sections */
+    section{padding:clamp(40px,7vw,80px) 0}
+    section h2{
+      font-family:Poppins, Inter, sans-serif;color:var(--accent-deep);
+      font-size:clamp(22px,3.4vw,36px);margin:0 0 16px;text-wrap:balance
+    }
+    .muted{color:#555;max-width:70ch}
+
+    /* About */
+    .about-grid{display:grid;gap:20px;align-items:center}
+    .about-grid img{border-radius:16px;box-shadow:var(--shadow-soft);border:1px solid rgba(56,83,53,.08)}
+
+    /* Services */
+    .services-grid{display:grid;gap:16px}
+    .card{
+      background:var(--white);border-radius:16px;padding:18px;border:1px solid rgba(56,83,53,.08);
+      box-shadow:var(--shadow-soft);transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+      transform:translateZ(0);
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(56,83,53,.16)}
+    .card .icon{
+      width:42px;height:42px;border-radius:12px;background:rgba(125,163,107,.12);
+      display:inline-grid;place-items:center;margin-bottom:8px;transition:transform .35s var(--ease)
+    }
+    .card:hover .icon{transform:scale(1.06)}
+    .card h3{margin:6px 0 6px;font-size:18px;color:var(--accent-deep);font-weight:700}
+    .card p{margin:0 0 12px;color:#444}
+    .card .quick{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;gap:8px}
+    .card .quick svg{transition:transform .3s var(--ease)}
+    .card .quick:hover svg{transform:translateX(4px)}
+
+    /* Benefits */
+    .benefits-list{display:grid;gap:12px}
+    .benefit{display:flex;gap:12px;align-items:flex-start;background:var(--white);border-radius:14px;padding:12px;border:1px solid rgba(56,83,53,.08)}
+    .benefit .bicon{width:34px;height:34px;border-radius:999px;background:rgba(233,196,122,.18);display:grid;place-items:center;flex:0 0 auto}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.7));border:1px solid rgba(56,83,53,.1);border-radius:14px;padding:14px;text-align:center}
+    .stat .num{font-family:Poppins, Inter, sans-serif;font-size:clamp(22px,3.4vw,30px);color:var(--accent-deep)}
+    .stat .lbl{color:#555;font-size:13px}
+
+    /* Testimonials (progressive: stacked by default; JS enhances to slider) */
+    .slider{position:relative}
+    .slides{display:grid;gap:14px}
+    .slide{
+      background:var(--white);border:1px solid rgba(56,83,53,.08);border-radius:16px;padding:18px;
+      box-shadow:var(--shadow-soft)
+    }
+    .slide .author{display:flex;align-items:center;gap:10px;margin-top:10px}
+    .slide .author img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid rgba(56,83,53,.1)}
+    .stars{color:#D8A84A;display:inline-flex}
+    .slider-controls{display:flex;gap:10px;justify-content:center;margin-top:10px}
+    .ctrl{
+      width:40px;height:40px;border-radius:10px;border:1px solid rgba(56,83,53,.2);background:var(--white);
+      display:grid;place-items:center;cursor:pointer;transition:transform .3s var(--ease), box-shadow .3s var(--ease)
+    }
+    .ctrl:hover{transform:translateY(-3px);box-shadow:0 10px 18px rgba(56,83,53,.12)}
+
+    /* FAQ */
+    .faq-item{background:var(--white);border:1px solid rgba(56,83,53,.1);border-radius:14px;overflow:hidden}
+    .faq-q{
+      width:100%;text-align:left;background:transparent;border:0;padding:14px 16px;font-weight:600;
+      display:flex;align-items:center;justify-content:space-between;cursor:pointer
+    }
+    .faq-a{
+      max-height:0;overflow:hidden;transition:max-height .35s var(--ease), opacity .35s var(--ease);
+      opacity:.6;padding:0 16px
+    }
+    .faq-item[open] .faq-a{max-height:260px;opacity:1;padding:0 16px 14px}
+    .faq-plus{transition:transform .35s var(--ease)}
+    .faq-item[open] .faq-plus{transform:rotate(45deg)}
+
+    /* Gemini Chat */
+    .chat-container {
+      background: var(--white);
+      border-radius: 16px;
+      border: 1px solid rgba(56,83,53,.1);
+      box-shadow: var(--shadow-soft);
+      max-width: 720px;
+      margin: 16px auto 0;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      height: 450px;
+    }
+    .chat-messages {
+      flex-grow: 1;
+      overflow-y: auto;
+      padding-right: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .chat-message {
+      padding: 10px 14px;
+      border-radius: 14px;
+      max-width: 85%;
+      line-height: 1.5;
+      animation: fadeIn .3s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .chat-message.user {
+      background: rgba(125,163,107,.12);
+      align-self: flex-end;
+      border-bottom-right-radius: 4px;
+    }
+    .chat-message.ai {
+      background: rgba(56,83,53,.06);
+      align-self: flex-start;
+      border-bottom-left-radius: 4px;
+    }
+    .chat-message.ai ul { margin: 8px 0 0; padding-left: 20px; }
+    .chat-message.ai li { margin-bottom: 4px; }
+    .chat-message.loading {
+      align-self: flex-start;
+      color: #777;
+    }
+    .chat-message.loading span {
+      display: inline-block;
+      width: 8px; height: 8px; border-radius: 50%; background: currentColor;
+      animation: bounce .8s infinite alternate;
+    }
+    .chat-message.loading span:nth-child(2) { animation-delay: .2s; }
+    .chat-message.loading span:nth-child(3) { animation-delay: .4s; }
+    @keyframes bounce {
+      to { transform: translateY(-4px); opacity: .5; }
+    }
+    #chat-form {
+      display: flex;
+      gap: 10px;
+      border-top: 1px solid rgba(56,83,53,.1);
+      padding-top: 12px;
+    }
+    #chat-input {
+      flex-grow: 1;
+      border: 1px solid rgba(56,83,53,.2);
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 15px;
+      background: var(--bg-cream);
+      transition: border .3s ease, box-shadow .3s ease;
+    }
+    #chat-input:focus {
+      outline: none;
+      border-color: var(--accent-olive);
+      box-shadow: 0 0 0 3px rgba(125,163,107,.2);
+    }
+    #chat-form button {
+      flex-shrink: 0;
+    }
+
+
+    /* CTA 2 */
+    .cta-final{
+      background:radial-gradient(1200px 300px at 100% -40%, rgba(233,196,122,.25), transparent 60%),
+                  radial-gradient(1000px 300px at 0% 140%, rgba(232,176,122,.18), transparent 60%),
+                  linear-gradient(135deg, var(--bg-cream), var(--accent-peach) 80%);
+      border-top:1px solid rgba(56,83,53,.08);border-bottom:1px solid rgba(56,83,53,.08)
+    }
+
+    /* Footer */
+    footer{background:linear-gradient(180deg, rgba(56,83,53,.04), transparent 30%)}
+    .footer-grid{display:grid;gap:16px}
+    .foot-title{font-weight:700;color:var(--accent-deep);margin-bottom:10px}
+    .foot a:hover{opacity:.85}
+    .legal{border-top:1px dashed rgba(56,83,53,.2);margin-top:12px;padding-top:12px;color:#555;font-size:13px}
+
+    /* Back to top */
+    .back-top{
+      position:fixed;right:16px;bottom:96px;z-index:55;opacity:0;visibility:hidden;
+      transition:opacity .3s ease, transform .3s var(--ease), visibility .3s ease;
+      transform:translateY(8px)
+    }
+    .back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+    .no-print{@media print {display:none !important}}
+
+    /* Floating buttons */
+    .fab{
+      position:fixed;bottom:18px;z-index:56;border-radius:999px;width:56px;height:56px;display:grid;place-items:center;
+      box-shadow:0 12px 26px rgba(0,0,0,.14);transition:transform .35s var(--ease), box-shadow .35s var(--ease), opacity .3s ease;
+      color:#fff
+    }
+    .fab:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.18)}
+    .fab-wa{right:16px;background:#25D366}
+    .fab-ig{left:16px;background:radial-gradient(circle at 30% 107%, #fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+    .fab-wa::after{
+      content:"";position:absolute;inset:0;border-radius:inherit;border:0;pointer-events:none
+    }
+    .fab-ig{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(214,36,159,.35)}70%{box-shadow:0 0 0 18px rgba(214,36,159,0)}100%{box-shadow:0 0 0 0 rgba(214,36,159,0)}}
+    @media (prefers-reduced-motion: reduce){.fab-ig{animation:none}}
+
+    /* Reveal on scroll */
+    .reveal{opacity:0;transform:translateY(12px);transition:transform .6s var(--ease), opacity .6s ease}
+    .reveal.in-view{opacity:1;transform:none}
+    .reveal-stagger > *{opacity:0;transform:translateY(12px)}
+    .reveal-stagger.in-view > *{opacity:1;transform:none;transition:transform .6s var(--ease), opacity .6s ease}
+    .reveal-stagger.in-view > *:nth-child(1){transition-delay:.05s}
+    .reveal-stagger.in-view > *:nth-child(2){transition-delay:.12s}
+    .reveal-stagger.in-view > *:nth-child(3){transition-delay:.18s}
+    .reveal-stagger.in-view > *:nth-child(4){transition-delay:.24s}
+    .reveal-stagger.in-view > *:nth-child(5){transition-delay:.3s}
+    .reveal-stagger.in-view > *:nth-child(6){transition-delay:.36s}
+    .reveal-stagger.in-view > *:nth-child(7){transition-delay:.42s}
+
+    /* Layout breakpoints */
+    @media (min-width:640px){
+      .about-grid{grid-template-columns:1.1fr 1fr}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .benefits-list{grid-template-columns:repeat(2,1fr)}
+      .footer-grid{grid-template-columns:1.2fr .9fr .8fr 1fr}
+    }
+    @media (min-width:1024px){
+      .hero .container{grid-template-columns:1.1fr 1fr;min-height:72vh}
+      .services-grid{grid-template-columns:repeat(3,1fr)}
+      .benefits-list{grid-template-columns:repeat(3,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <a href="#inicio" class="visually-hidden">Saltar al contenido</a>
+
+  <!-- Preloader: progress simulation replaced by real load event -->
+  <div id="preloader" role="status" aria-live="polite">
+    <div class="wrap">
+      <h1>Florencia D'Egidio | Nutricionista</h1>
+      <div class="bar" aria-hidden="true"><span id="preload-fill"></span></div>
+      <div class="percent" aria-label="Progreso de carga"><span id="preload-perc">0</span>%</div>
+    </div>
+  </div>
+
+  <header id="top">
+    <div class="container">
+      <nav aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <svg aria-hidden="true" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="30" stroke="var(--accent-deep)" stroke-width="2" opacity=".6"/>
+            <path d="M18 38c7-1 12-6 16-12 3-5 8-8 12-8-1 9-6 18-14 24-5 4-9 5-14 4" stroke="var(--accent-olive)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 22c-6 1-10 5-12 10" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+          </svg>
+          <span class="name">Florencia D'Egidio</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">Sobre mí</a>
+          <a href="#services">Servicios</a>
+          <a href="#testimonials">Testimonios</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contacto</a>
+          <a class="btn" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quisiera%20reservar%20un%20turno" target="_blank" rel="noopener" aria-label="Reservar turno por WhatsApp">
+            <!-- chat icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 12a8 8 0 1 1-3.1-6.3L21 3l-2 5.8A8 8 0 0 1 20 12Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Reservar turno
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero" aria-label="Introducción">
+      <svg class="decor" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,320 C160,260 280,360 420,320 C560,280 720,140 900,200 C1040,250 1140,210 1200,180 L1200,0 L0,0 Z" fill="#FFFFFF" opacity=".25"></path>
+      </svg>
+      <div class="container">
+        <div class="reveal">
+          <h1><span class="underline">Nutrición integral</span> para tu vida real</h1>
+          <p class="subtitle">Planes personalizados que respetan tu ritmo, tus gustos y tu salud emocional.</p>
+          <div class="cta-inline">
+            <a class="btn btn-glow" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quisiera%20reservar%20un%20turno" target="_blank" rel="noopener" aria-label="Reservar turno por WhatsApp ahora">Reservar turno</a>
+            <a class="btn btn-ghost" href="#services" aria-label="Ver servicios disponibles">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-media reveal tilt" aria-label="Tarjeta de presentación de Florencia D'Egidio">
+          <div class="profile-card">
+            <img src="https://placehold.co/500x560/E8B07A/2E2E2E?text=Florencia" loading="eager" fetchpriority="high" decoding="async" alt="Retrato profesional de Florencia D'Egidio">
+            <div class="microcard" aria-label="Credenciales">
+              <small>UBA | <strong>M.N. 10575</strong></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="about" class="reveal">
+      <div class="container about-grid">
+        <div>
+          <img src="https://placehold.co/1200x800/7DA36B/FFFFFF?text=Nutrición+Integral" alt="Florencia D'Egidio - nutricionista" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <h2>Sobre mí</h2>
+          <p class="muted">Soy Florencia D'Egidio, nutricionista graduada en UBA (M.N. 10575). Trabajo con un enfoque integral que combina evidencia científica, escucha activa y herramientas prácticas para que la alimentación sea sostenible y disfrutable.</p>
+          <p class="muted">Mi práctica une nutrición, hábitos y bienestar emocional. Diseño planes realistas, con recetas simples, seguimiento cercano y una mirada respetuosa de tu historia con la comida.</p>
+          <div class="cta-inline">
+            <a class="btn" href="#services" aria-label="Conoce mi método y servicios">Conoce mi método</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/florde.nutri" target="_blank" rel="noopener" aria-label="Ver Instagram de Florencia">@florde.nutri</a>
+          </div>
+        </div>
+      </div>
+      <!-- Person schema JSON-LD -->
+      <script type="application/ld+json">
+      {
+        "@context":"https://schema.org",
+        "@type":"Person",
+        "name":"Florencia D'Egidio",
+        "jobTitle":"Nutricionista",
+        "url":"https://example.com/",
+        "image":"https://placehold.co/500x560/E8B07A/2E2E2E",
+        "affiliation":{"@type":"CollegeOrUniversity","name":"Universidad de Buenos Aires"},
+        "identifier":{"@type":"PropertyValue","name":"M.N.","value":"10575"},
+        "sameAs":["https://www.instagram.com/florde.nutri"]
+      }
+      </script>
+    </section>
+
+    <!-- Servicios -->
+    <section id="services" aria-label="Servicios">
+      <div class="container">
+        <h2 class="reveal">Servicios</h2>
+        <p class="muted reveal">Acompañamiento humano y basado en evidencia, pensado para objetivos sostenibles.</p>
+        <div class="services-grid reveal-stagger">
+          <!-- Card 1 -->
+          <article class="card tilt" aria-label="Consulta inicial">
+            <div class="icon" aria-hidden="true">
+              <!-- plate icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8" stroke="var(--accent-deep)" stroke-width="1.6"/>
+                <path d="M4 12h16M9 8h6M9 16h6" stroke="var(--accent-olive)" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Consulta inicial (online/presencial)</h3>
+            <p>Evaluación completa y plan inicial adaptado a tus objetivos.</p>
+            <a class="quick" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quiero%20agendar%20Consulta%20inicial" target="_blank" rel="noopener" aria-label="Reservar Consulta inicial">
+              Reservar
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17l7-7m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- Card 2 -->
+          <article class="card tilt" aria-label="Plan nutricional integral">
+            <div class="icon" aria-hidden="true">
+              <!-- leaf icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M20 4C12 4 8 8 6 12s0 8 6 8 8-4 8-8V4Z" stroke="var(--accent-deep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M8 16c2-2 6-6 12-8" stroke="var(--accent-olive)" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Plan nutricional integral</h3>
+            <p>Menús, recetas, seguimiento y ajustes para resultados reales.</p>
+            <a class="quick" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quiero%20info%20del%20Plan%20nutricional%20integral" target="_blank" rel="noopener" aria-label="Reservar Plan nutricional integral">Reservar
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17l7-7m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- Card 3 -->
+          <article class="card tilt" aria-label="Acompañamiento en lactancia">
+            <div class="icon" aria-hidden="true">
+              <!-- heart/leaf -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 20s-7-4.5-7-9.5A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 7 2.5C19 15.5 12 20 12 20Z" stroke="var(--accent-deep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Acompañamiento en lactancia</h3>
+            <p>Nutrición para madre y bebé, con guía práctica y contención.</p>
+            <a class="quick" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20necesito%20Acompa%C3%B1amiento%20en%20lactancia" target="_blank" rel="noopener" aria-label="Reservar Acompañamiento en lactancia">Reservar
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17l7-7m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- Card 4 -->
+          <article class="card tilt" aria-label="Talleres y recetas prácticas">
+            <div class="icon" aria-hidden="true">
+              <!-- calendar icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="5" width="18" height="16" rx="2" stroke="var(--accent-deep)" stroke-width="1.6"/>
+                <path d="M16 3v4M8 3v4M3 10h18" stroke="var(--accent-olive)" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Talleres y recetas prácticas</h3>
+            <p>Educación nutricional aplicada para cocinar rico y fácil.</p>
+            <a class="quick" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20me%20interesan%20los%20Talleres%20y%20recetas" target="_blank" rel="noopener" aria-label="Reservar Talleres y recetas">Reservar
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17l7-7m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section aria-label="Beneficios">
+      <div class="container">
+        <h2 class="reveal">¿Por qué elegirme?</h2>
+        <div class="benefits-list reveal-stagger">
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 13c6-1 8-7 16-8-1 8-6 14-12 16-2 1-4 1-6 0" stroke="var(--accent-deep)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Plan 100% personalizado</strong><br><small>Diseñado para tu contexto, horarios y preferencias.</small></div>
+          </div>
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="var(--accent-deep)" stroke-width="1.6"/><path d="M12 8v8M8 12h8" stroke="var(--accent-olive)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Abordaje integral</strong><br><small>Físico, emocional y social. Sin culpas, sin extremos.</small></div>
+          </div>
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 18l6-12 6 12H6z" stroke="var(--accent-deep)" stroke-width="1.6"/></svg>
+            </div>
+            <div><strong>Seguimiento cercano</strong><br><small>Ajustes frecuentes y soporte por mensajes.</small></div>
+          </div>
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h12a4 4 0 1 1 0 8H4z" stroke="var(--accent-deep)" stroke-width="1.6"/><path d="M8 7v10" stroke="var(--accent-olive)" stroke-width="1.6"/></svg>
+            </div>
+            <div><strong>Recetas reales y fáciles</strong><br><small>Ideas ricas, accesibles y con lista de compras.</small></div>
+          </div>
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="var(--accent-deep)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Inclusión alimentaria</strong><br><small>Vegano/vegetariano, celiaquía, embarazo y lactancia.</small></div>
+          </div>
+          <div class="benefit">
+            <div class="bicon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12a7 7 0 1 0 14 0A7 7 0 0 0 5 12Z" stroke="var(--accent-deep)" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="var(--accent-olive)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Horarios flexibles</strong><br><small>Online y presencial en CABA.</small></div>
+          </div>
+        </div>
+
+        <!-- Stats counters -->
+        <div class="stats reveal-stagger" aria-label="Indicadores">
+          <div class="stat"><div class="num counter" data-target="850">0</div><div class="lbl">Pacientes acompañados</div></div>
+          <div class="stat"><div class="num counter" data-target="8">0</div><div class="lbl">Años de experiencia</div></div>
+          <div class="stat"><div class="num counter" data-target="120">0</div><div class="lbl">Turnos/mes</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonials" aria-label="Testimonios">
+      <div class="container">
+        <h2 class="reveal">Testimonios</h2>
+        <div class="slider reveal" data-autoplay="true" data-interval="6000" aria-roledescription="carousel" aria-label="Opiniones de pacientes">
+          <div class="slides" id="slides" aria-live="polite">
+            <article class="slide" aria-label="Testimonio de Mariana R.">
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <p>"Me ayudó a comer sin culpa y con resultados reales."</p>
+              <div class="author">
+                <img src="https://placehold.co/80x80/E8B07A/FFFFFF?text=M" alt="Foto de Mariana" loading="lazy" decoding="async">
+                <div><strong>Mariana R.</strong><br><small>Paciente</small></div>
+              </div>
+            </article>
+            <article class="slide" aria-label="Testimonio de Lucas P.">
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <p>"Plan simple, fácil de seguir, y con apoyo constante."</p>
+              <div class="author">
+                <img src="https://placehold.co/80x80/7DA36B/FFFFFF?text=L" alt="Foto de Lucas" loading="lazy" decoding="async">
+                <div><strong>Lucas P.</strong><br><small>Paciente</small></div>
+              </div>
+            </article>
+            <article class="slide" aria-label="Testimonio de Sofía G.">
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <p>"Acompañamiento en lactancia fundamental para mi confianza."</p>
+              <div class="author">
+                <img src="https://placehold.co/80x80/385335/FFFFFF?text=S" alt="Foto de Sofía" loading="lazy" decoding="async">
+                <div><strong>Sofía G.</strong><br><small>Paciente</small></div>
+              </div>
+            </article>
+          </div>
+          <div class="slider-controls no-print" aria-hidden="false">
+            <button class="ctrl" id="prev" aria-label="Anterior" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="ctrl" id="next" aria-label="Siguiente" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-label="Preguntas frecuentes">
+      <div class="container">
+        <h2 class="reveal">Preguntas frecuentes</h2>
+        <div class="reveal-stagger" role="list">
+          <details class="faq-item" role="listitem">
+            <summary class="faq-q">
+              ¿Cómo reservo una consulta?
+              <span class="faq-plus" aria-hidden="true">＋</span>
+            </summary>
+            <div class="faq-a" role="region" aria-label="Respuesta">
+              Vía WhatsApp al botón de la web o por formulario de contacto. Te respondo dentro del día.
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-q">¿Trabajas online?
+              <span class="faq-plus" aria-hidden="true">＋</span>
+            </summary>
+            <div class="faq-a" role="region" aria-label="Respuesta">
+              Sí. Realizo consultas por telemedicina y también en consultorio en CABA.
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-q">¿Haces planes veganos/vegetarianos?
+              <span class="faq-plus" aria-hidden="true">＋</span>
+            </summary>
+            <div class="faq-a" role="region" aria-label="Respuesta">
+              Sí. Trabajo con enfoque inclusivo y adaptado a tus elecciones alimentarias.
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-q">¿Cuánto dura la primera consulta?
+              <span class="faq-plus" aria-hidden="true">＋</span>
+            </summary>
+            <div class="faq-a" role="region" aria-label="Respuesta">
+              Aproximadamente 60 minutos. Incluye evaluación integral y plan inicial.
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-q">¿Cómo son los pagos?
+              <span class="faq-plus" aria-hidden="true">＋</span>
+            </summary>
+            <div class="faq-a" role="region" aria-label="Respuesta">
+              Transferencia, tarjeta o efectivo en consultorio. Se confirma el turno con pago/depósito.
+            </div>
+          </details>
+        </div>
+      </div>
+      <!-- FAQPage JSON-LD -->
+      <script type="application/ld+json">
+      {
+        "@context":"https://schema.org",
+        "@type":"FAQPage",
+        "mainEntity":[
+          {"@type":"Question","name":"¿Cómo reservo una consulta?","acceptedAnswer":{"@type":"Answer","text":"Vía WhatsApp al botón de la web o por formulario de contacto. Te respondo dentro del día."}},
+          {"@type":"Question","name":"¿Trabajas online?","acceptedAnswer":{"@type":"Answer","text":"Sí. Realizo consultas por telemedicina y también en consultorio en CABA."}},
+          {"@type":"Question","name":"¿Haces planes veganos/vegetarianos?","acceptedAnswer":{"@type":"Answer","text":"Sí. Trabajo con enfoque inclusivo y adaptado a tus elecciones alimentarias."}},
+          {"@type":"Question","name":"¿Cuánto dura la primera consulta?","acceptedAnswer":{"@type":"Answer","text":"Aproximadamente 60 minutos. Incluye evaluación integral y plan inicial."}},
+          {"@type":"Question","name":"¿Cómo son los pagos?","acceptedAnswer":{"@type":"Answer","text":"Transferencia, tarjeta o efectivo en consultorio. Se confirma el turno con pago/depósito."}}
+        ]
+      }
+      </script>
+    </section>
+
+    <!-- Gemini Chat -->
+    <section id="gemini-chat" aria-label="Asistente de Nutrición con IA">
+      <div class="container">
+        <h2 class="reveal">¿Tenés una duda rápida?</h2>
+        <p class="muted reveal">Usá esta asistente de IA para preguntas generales sobre nutrición. Recordá que no reemplaza una consulta profesional.</p>
+        <div class="chat-container reveal">
+          <div class="chat-messages"></div>
+          <form id="chat-form">
+            <input type="text" id="chat-input" placeholder="Ej: ¿Qué es una proteína completa?" required autocomplete="off">
+            <button class="btn" type="submit" aria-label="Enviar pregunta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta-final" aria-label="Reserva tu consulta">
+      <div class="container reveal">
+        <h2>Reservá tu primera consulta</h2>
+        <p class="muted">Turnos limitados — consulta vía WhatsApp.</p>
+        <div class="cta-inline">
+          <a class="btn btn-glow" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quisiera%20reservar%20mi%20primera%20consulta" target="_blank" rel="noopener" aria-label="Iniciar chat de WhatsApp para reservar">Ir a WhatsApp</a>
+          <a class="btn btn-ghost" href="#faq" aria-label="Ver preguntas frecuentes">Ver preguntas frecuentes</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" role="contentinfo">
+    <div class="container foot">
+      <div class="footer-grid">
+        <div>
+          <div class="foot-title">Contacto</div>
+          <p>
+            Tel: <a href="tel:+541123913807" aria-label="Llamar al teléfono de contacto">+54 11 2391 3807</a><br>
+            WhatsApp: <a href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quisiera%20reservar%20un%20turno" target="_blank" rel="noopener">wa.me/541123913807</a><br>
+            Email: <a href="mailto:hola@flordenutri.com">hola@flordenutri.com</a>
+          </p>
+          <p>Ubicación: Palermo, Ciudad Autónoma de Buenos Aires</p>
+          <p>Horario: Lun–Vie 9 a 19 hs</p>
+        </div>
+        <div>
+          <div class="foot-title">Redes</div>
+          <p>
+            <a href="https://www.instagram.com/florde.nutri" target="_blank" rel="noopener">Instagram @florde.nutri</a>
+          </p>
+          <p>Credenciales: UBA | Matrícula Nacional 10575</p>
+        </div>
+        <div>
+          <div class="foot-title">Enlaces</div>
+          <p><a href="#about">Sobre mí</a><br>
+             <a href="#services">Servicios</a><br>
+             <a href="#testimonials">Testimonios</a><br>
+             <a href="#faq">FAQ</a>
+          </p>
+        </div>
+        <div>
+          <div class="foot-title">Legales</div>
+          <p><a href="#aviso-legal">Aviso legal</a><br><a href="#privacidad">Política de privacidad</a></p>
+        </div>
+      </div>
+      <div class="legal">
+        <small>© <span id="year"></span> Florencia D'Egidio. Todos los derechos reservados.</small>
+      </div>
+    </div>
+    <!-- LocalBusiness / Person with contactPoint -->
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"LocalBusiness",
+      "name":"Florencia D'Egidio - Nutricionista",
+      "image":"https://placehold.co/500x560/E8B07A/2E2E2E",
+      "url":"https://example.com/",
+      "telephone":"+54 11 2391 3807",
+      "address":{
+        "@type":"PostalAddress",
+        "addressLocality":"Palermo",
+        "addressRegion":"Ciudad Autónoma de Buenos Aires",
+        "addressCountry":"AR"
+      },
+      "areaServed":"AR",
+      "sameAs":["https://www.instagram.com/florde.nutri"],
+      "contactPoint":[{
+        "@type":"ContactPoint",
+        "contactType":"customer support",
+        "telephone":"+54 11 2391 3807",
+        "url":"https://wa.me/541123913807",
+        "availableLanguage":["es-AR"]
+      }]
+    }
+    </script>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" class="btn back-top no-print" aria-label="Volver arriba">↑</a>
+
+  <!-- Floating action buttons -->
+  <a class="fab fab-wa no-print" href="https://wa.me/541123913807?text=Hola%20Florencia%2C%20quisiera%20reservar%20un%20turno" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.8-1.3A9 9 0 1 0 12 3Z" stroke="#fff" stroke-width="1.6"/>
+      <path d="M8.8 9.3c0 3 3 5.4 4.8 5.4.6 0 1.5-.6 1.7-1.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+  </a>
+  <a class="fab fab-ig no-print" href="https://www.instagram.com/florde.nutri" target="_blank" rel="noopener" aria-label="Instagram">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="1.6"/>
+      <circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="1.6"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="#fff"/>
+    </svg>
+  </a>
+
+  <script>
+    // Helpers
+    const $ = s => document.querySelector(s);
+    const $$ = s => document.querySelectorAll(s);
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Header scroll state
+    const header = document.querySelector('header');
+    const backTop = document.querySelector('.back-top');
+    const onScroll = () => {
+      const y = window.scrollY || document.documentElement.scrollTop;
+      header.classList.toggle('scrolled', y > 10);
+      backTop.classList.toggle('show', y > 500);
+    };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+
+    // Year
+    $('#year').textContent = new Date().getFullYear();
+
+    // Preloader: simulate + complete on load (respects reduced motion)
+    (function(){
+      const preloader = $('#preloader');
+      const fill = $('#preload-fill');
+      const perc = $('#preload-perc');
+      let p = 0, maxBefore = prefersReduced ? 98 : 92;
+      const tick = () => {
+        p += prefersReduced ? 10 : Math.max(1, Math.floor(Math.random()*6));
+        if(p > maxBefore) p = maxBefore;
+        fill.style.width = p + '%';
+        perc.textContent = p;
+      };
+      let iv = setInterval(tick, prefersReduced ? 60 : 120);
+      const done = () => {
+        clearInterval(iv);
+        p = 100; fill.style.width = '100%'; perc.textContent = 100;
+        preloader.classList.add('done');
+        setTimeout(()=> preloader.remove(), 700);
+      };
+      window.addEventListener('load', done);
+      // Safety timeout
+      setTimeout(()=> { if (p < 50) { p = 50; fill.style.width = '50%'; perc.textContent = 50; } }, 1200);
+    })();
+
+    // IntersectionObserver for reveal + counters
+    (function(){
+      const obs = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){ e.target.classList.add('in-view'); obs.unobserve(e.target); }
+        });
+      },{threshold:.15});
+      $$('.reveal, .reveal-stagger').forEach(el=>obs.observe(el));
+
+      const counters = document.querySelectorAll('.counter');
+      const obsC = new IntersectionObserver(entries=>{
+        entries.forEach(({isIntersecting,target})=>{
+          if(!isIntersecting) return;
+          const end = parseInt(target.getAttribute('data-target'),10) || 0;
+          if (prefersReduced || end < 10) { target.textContent = end + (end>=100 ? '+' : ''); obsC.unobserve(target); return; }
+          let cur = 0;
+          const step = Math.ceil(end / 60);
+          const inc = () => {
+            cur += step; if(cur >= end){cur = end; target.textContent = end + (end>=100 ? '+' : '');}
+            else { target.textContent = cur; requestAnimationFrame(inc); }
+          };
+          requestAnimationFrame(inc);
+          obsC.unobserve(target);
+        });
+      },{threshold:.3});
+      counters.forEach(c=>obsC.observe(c));
+    })();
+
+    // Minimal slider (enhance if JS)
+    (function(){
+      const slider = $('.slider'); if(!slider) return;
+      const slidesWrap = slider.querySelector('#slides');
+      const slides = Array.from(slidesWrap.children);
+      let i = 0, timer = null, interval = parseInt(slider.dataset.interval || '6000',10);
+
+      // Enhance layout
+      slidesWrap.style.display = 'grid';
+      slidesWrap.style.gridAutoFlow = 'column';
+      slidesWrap.style.gridAutoColumns = '100%';
+      slidesWrap.style.overflow = 'hidden';
+      slidesWrap.style.scrollSnapType = 'x mandatory';
+      slides.forEach(s => { s.style.scrollSnapAlign = 'start'; });
+
+      const go = (idx) => {
+        i = (idx + slides.length) % slides.length;
+        slidesWrap.scrollTo({left: slidesWrap.clientWidth * i, behavior: prefersReduced ? 'auto' : 'smooth'});
+        slides.forEach((s,j)=> s.setAttribute('aria-hidden', j!==i));
+      };
+      const prev = () => go(i-1);
+      const next = () => go(i+1);
+
+      $('#prev').addEventListener('click', prev);
+      $('#next').addEventListener('click', next);
+
+      const start = () => {
+        if (slider.dataset.autoplay !== 'true') return;
+        stop();
+        timer = setInterval(next, interval);
+      };
+      const stop = () => { if(timer) clearInterval(timer); timer = null; };
+
+      slider.addEventListener('mouseenter', stop);
+      slider.addEventListener('mouseleave', start);
+      slider.addEventListener('focusin', stop);
+      slider.addEventListener('focusout', start);
+      window.addEventListener('resize', ()=>go(i));
+
+      go(0); start();
+    })();
+
+    // Accordion keyboard support for <details> fallback
+    (function(){
+      document.querySelectorAll('.faq-item summary').forEach(sum=>{
+        sum.addEventListener('keydown', (e)=>{
+          if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); sum.parentElement.open = !sum.parentElement.open; }
+        });
+      });
+    })();
+
+    // Tilt effect on cards (fallback to lift on touch)
+    (function(){
+      const cards = document.querySelectorAll('.tilt');
+      const hasTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      if (hasTouch || prefersReduced) return; // fallback to hover lift only
+      const bounds = el => el.getBoundingClientRect();
+      cards.forEach(card=>{
+        let raf;
+        const onMove = (e)=>{
+          const r = bounds(card);
+          const cx = e.clientX - r.left, cy = e.clientY - r.top;
+          const rx = ((cy - r.height/2) / r.height) * -8;
+          const ry = ((cx - r.width/2) / r.width) * 8;
+          cancelAnimationFrame(raf);
+          raf = requestAnimationFrame(()=> card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) translateY(-2px)`);
+        };
+        const onLeave = ()=>{
+          cancelAnimationFrame(raf);
+          card.style.transform = '';
+        };
+        card.addEventListener('mousemove', onMove);
+        card.addEventListener('mouseleave', onLeave);
+      });
+    })();
+
+    // Accessible smooth scroll for internal links (honors reduced motion)
+    document.addEventListener('click', e=>{
+      const a = e.target.closest('a[href^="#"]'); if(!a) return;
+      const id = a.getAttribute('href').slice(1); if(!id) return;
+      const el = document.getElementById(id); if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior: prefersReduced ? 'auto' : 'smooth', block:'start'});
+      el.setAttribute('tabindex','-1'); el.focus({preventScroll:true});
+      setTimeout(()=> el.removeAttribute('tabindex'), 500);
+    });
+
+    // Lazy-ripple for WhatsApp FAB on hover
+    (function(){
+      const wa = document.querySelector('.fab-wa');
+      if(!wa) return;
+      wa.addEventListener('mouseenter', ()=>{
+        wa.style.boxShadow = '0 18px 36px rgba(37,211,102,.35)';
+      });
+      wa.addEventListener('mouseleave', ()=>{
+        wa.style.boxShadow = '';
+      });
+    })();
+
+    // Gemini Chatbot
+    (function(){
+      const chatForm = $('#chat-form');
+      if (!chatForm) return;
+
+      const chatInput = $('#chat-input');
+      const chatMessages = $('.chat-messages');
+      const apiKey = ''; // <-- ***FIX: Removed the exhausted API key***
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+      const addMessage = (text, sender, isLoading = false) => {
+        const messageEl = document.createElement('div');
+        messageEl.classList.add('chat-message', sender);
+        if (isLoading) {
+          messageEl.classList.add('loading');
+          messageEl.innerHTML = '<span></span><span></span><span></span>';
+        } else {
+          // A simple markdown to HTML converter for bold and lists
+          let formattedText = text
+              .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+              .replace(/^\* (.*$)/gm, '<li>$1</li>')
+              .replace(/(\<\/li\>)(?!.*\<li\>)/s, '$1</ul>')
+              .replace(/(\<li\>)(?!.*\<\/ul\>)/s, '<ul>$1')
+              .replace(/\n/g, '<br>');
+          messageEl.innerHTML = formattedText;
+        }
+        chatMessages.appendChild(messageEl);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      };
+      
+      const fetchWithExponentialBackoff = async (url, options, maxRetries = 3) => {
+        let delay = 1000; // Initial delay 1s
+        let lastResponse; // <-- ***FIX: Store the last response***
+        for (let i = 0; i < maxRetries; i++) {
+          try {
+            const response = await fetch(url, options);
+            lastResponse = response; // <-- ***FIX: Store every response***
+            if (response.status !== 429) {
+                return response; // Not a rate limit error, proceed
+            }
+            // It is a 429 error, wait and retry
+            if (i < maxRetries -1) { // Don't log on the last attempt
+              console.log(`API rate limit exceeded. Retrying in ${delay / 1000}s... (Attempt ${i + 1}/${maxRetries})`);
+            }
+          } catch (error) {
+            // This catches network errors, etc.
+             if (i < maxRetries - 1) {
+                console.log(`Fetch failed. Retrying in ${delay / 1000}s... (Attempt ${i + 1}/${maxRetries})`);
+             }
+             if (!lastResponse) { // If fetch truly failed without a response object
+                // Create a mock response for consistent error handling
+                lastResponse = new Response(JSON.stringify({ error: { message: "Network error or fetch failed." } }), { status: 500 });
+             }
+          }
+          await new Promise(resolve => setTimeout(resolve, delay));
+          delay *= 2; // Double the delay for the next attempt
+        }
+        // If all retries fail, return the last response to be handled by the caller.
+        return lastResponse; // <-- ***FIX: Return last response instead of throwing***
+      };
+
+
+      const handleChatSubmit = async (e) => {
+        e.preventDefault();
+        const userQuery = chatInput.value.trim();
+        if (!userQuery) return;
+
+        addMessage(userQuery, 'user');
+        chatInput.value = '';
+        addMessage('', 'ai', true); // Loading indicator
+
+        const systemPrompt = `Eres 'Nutri-IA', una asistente de IA amigable y servicial para el sitio web de Florencia D'Egidio, una nutricionista profesional. Tu propósito es responder preguntas generales sobre nutrición, hábitos saludables y recetas simples.
+        Reglas estrictas:
+        1.  **NO ERES UN PROFESIONAL MÉDICO**: Siempre, sin excepción, debes aclarar que tu consejo es informativo y general, y NO reemplaza una consulta personalizada con una nutricionista profesional como Florencia.
+        2.  **PROMOCIONA LA CONSULTA**: Anima activamente a los usuarios a reservar una consulta con Florencia para obtener un plan personalizado. Proporciona su enlace de WhatsApp: https://wa.me/541123913807.
+        3.  **MANTÉN EL ENFOQUE**: Responde únicamente a preguntas relacionadas con nutrición, comida, salud, bienestar y ejercicio. Si te preguntan algo fuera de estos temas (ej: política, programación, historia), rehúsa cortésmente la respuesta diciendo algo como: "Mi especialidad es la nutrición. ¿Tenés alguna consulta sobre alimentación o hábitos saludables?".
+        4.  **TONO Y LENGUAJE**: Usa un tono cercano, positivo y alentador. Habla en español de Argentina (usando 'vos' en lugar de 'tú'). Mantén las respuestas claras y no demasiado largas.
+        5.  **SEGURIDAD PRIMERO**: No des consejos sobre dosificaciones de suplementos, dietas extremas o manejo de condiciones médicas específicas. Para eso, siempre debes referir al usuario a una consulta profesional.`;
+        
+        try {
+          const payload = {
+            contents: [{ parts: [{ text: userQuery }] }],
+            systemInstruction: {
+              parts: [{ text: systemPrompt }]
+            },
+            generationConfig: {
+              temperature: 0.7,
+              topK: 1,
+              topP: 1,
+              maxOutputTokens: 2048,
+            }
+          };
+
+          const response = await fetchWithExponentialBackoff(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          
+          if (!response.ok) {
+              const errorBody = await response.text();
+              // Now this will catch the final 429 error after backoff retries
+              throw new Error(`API error: ${response.status} - ${errorBody}`);
+          }
+
+          const result = await response.json();
+          const loadingEl = chatMessages.querySelector('.loading');
+          if (loadingEl) loadingEl.remove();
+          
+          if (result.candidates && result.candidates.length > 0 && result.candidates[0].content) {
+            const aiText = result.candidates[0].content.parts[0].text;
+            addMessage(aiText, 'ai');
+          } else {
+             // Handle cases where response is blocked or empty
+            const blockReason = result.candidates?.[0]?.finishReason;
+            const safetyRating = result.candidates?.[0]?.safetyRatings?.[0]?.category;
+            console.warn('Gemini response blocked:', {blockReason, safetyRating});
+            addMessage('No pude procesar esa pregunta. ¿Podrías intentar reformularla? Recordá que solo puedo hablar de nutrición.', 'ai');
+          }
+
+        } catch (error) {
+          console.error("Error calling Gemini API:", error);
+          const loadingEl = chatMessages.querySelector('.loading');
+          if (loadingEl) loadingEl.remove();
+          addMessage('Lo siento, no puedo responder en este momento. Intenta más tarde o contacta directamente a Florencia por WhatsApp.', 'ai');
+        }
+      };
+
+      chatForm.addEventListener('submit', handleChatSubmit);
+      // Initial greeting message
+      setTimeout(() => {
+        addMessage("¡Hola! Soy Nutri-IA, tu asistente virtual. ¿Tenés alguna duda general sobre nutrición o recetas saludables?", 'ai');
+      }, 500);
+    })();
+  </script>
+
+  <!-- Instrucciones de despliegue:
+    1) Reemplazar imágenes en carpeta /assets (hero.jpg, headshot.jpg, service-*.jpg); si faltan, quedarán los placeholders SVG.
+    2) Cambiar número de WhatsApp en los href de wa.me (buscar "541123913807").
+    3) Ajustar colores desde las variables CSS en :root (paleta definida al inicio).
+  -->
+</body>
+</html>
+
